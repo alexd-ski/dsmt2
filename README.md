@@ -1,4 +1,6 @@
 > An updated version of the Dumb Simple Monitoring Tool
+>
+> **disclaimer**: ai helped write this code!
 
 ### **background**: 
 Display a single unified monitoring interface for (home) servers for 
