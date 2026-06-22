@@ -1,0 +1,44 @@
+{
+  "dsmt": {
+    "update_interval": 10,
+    "port": 8000,
+    "host": "100.105.14.7",
+    "server_name": "Thor",
+    "server_description": "Alex's new and improved server",
+    "sections": {
+      "docker": true,
+      "systemd": true,
+      "processes": true,
+      "internet": true
+    }
+  },
+  "docker": {
+    "include_filter": ["*"],
+    "exclude_filter": []
+  },
+  "systemd": {
+    "sshd": {
+      "query": "sshd",
+      "description": "SSH",
+      "ports": [22]
+    }
+  },
+  "ps": {
+    "dsmt": {
+      "query": "dsmt",
+      "description": "This application",
+      "ports": [8000]
+    },
+    "Gunicorn": {
+      "query": "gunicorn",
+      "description": "Python WSGI server",
+      "ports": [8080]
+    }
+  },
+  "internet connection": {
+    "host": "1.1.1.1",
+    "interval": 60,
+    "timeout": 5,
+    "report_intervals": ["5m", "1d", "1Y"]
+  }
+}
